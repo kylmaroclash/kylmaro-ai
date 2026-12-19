@@ -85,8 +85,8 @@ Still stuck? Press **Copy report** under the Check setup results and [open an is
 
 | Model | Original creator | Best deck | How good (Kylmaro's opinion) |
 |---|---|---|---|
-| **Kylmaro-PlanC-u280** | Superbaaaaber, trained further by Kylmaro | Evo Furnace / Hero E-Wiz | 1st / 2nd best. Defends a little better than v15 |
-| **v15-general** | Jaasssoooonnnnn and FirstLight CR | Any deck, best with bridge spam | 1st / 2nd best |
+| **Kylmaro-PlanC-u280** | Superbaaaaber, trained further by Kylmaro | Evo Furnace / Hero E-Wiz | Best model can only run one deck. Way better than at the bridge spam deck it was trained on, defends better than v15. This was the model that got top 10 on Nulls Royale. |
+| **v15-general** | Jaasssoooonnnnn and FirstLight CR | Any deck, best with bridge spam | 2nd best/ Best generalist model (Best at most decks) |
 | **PlanC-EntityV2** | Superbaaaaber | Graveyard Poison | 3rd best |
 | **CR-Kata-v2** | chen-006 | Any deck | Promising, few live matches so far |
 | **GolemSmash v1 / v2** | willyy5 | Golem | Good for mid-ladder |
