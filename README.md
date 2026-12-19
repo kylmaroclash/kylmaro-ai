@@ -3,7 +3,7 @@
 # Kylmaro AI
 
 <p align="center"><a href="https://github.com/kylmaroclash/kylmaro-ai/releases/latest/download/KylmaroAI-Setup.exe"><img src="docs/media/download.svg" width="420" alt="Download Kylmaro AI for Windows"></a></p>
-<p align="center"><a href="https://discord.gg/4eWVYrfVb"><img src="docs/media/discord.svg" width="420" alt="Join the Kylmaro Discord"></a></p>
+<p align="center"><a href="https://discord.gg/aDm6TVs2AU"><img src="docs/media/discord.svg" width="420" alt="Join the Kylmaro Discord"></a></p>
 
 Climbed into the top 10 on Null's Royale and broke past the top 1,000 on Clash Royale, here is the full breakdown of how it works. The app by **Kylmaro** that plays Clash Royale battles in the MuMu emulator with six different AI models. Pick a model, press PLAY, and watch what it is thinking.
 
@@ -66,7 +66,7 @@ Press **Check setup** first: it finds most of these by itself.
 | **Cards land in the wrong place** | The MuMu screen has to be exactly 900x2000 |
 | **CR-Kata does not load** | Your processor may be too old for it (it needs AVX2). Pick another model |
 
-Still stuck? Press **Copy report** under the Check setup results, then ask on [Discord](https://discord.gg/4eWVYrfVb) or [open an issue](https://github.com/kylmaroclash/kylmaro-ai/issues/new/choose). The report has no account or device names in it.
+Still stuck? Press **Copy report** under the Check setup results, then ask on [Discord](https://discord.gg/aDm6TVs2AU) or [open an issue](https://github.com/kylmaroclash/kylmaro-ai/issues/new/choose). The report has no account or device names in it.
 
 ### If you would rather not run an .exe
 1. Install [Python 3.12](https://www.python.org/downloads/) (tick "py launcher" if it asks). On this page click the green **Code** button > **Download ZIP**, and unzip it.
