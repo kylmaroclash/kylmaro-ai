@@ -2,6 +2,8 @@
 
 # Kylmaro AI
 
+<p align="center"><a href="https://github.com/kylmaroclash/kylmaro-ai/releases/latest/download/KylmaroAI-Setup.exe"><img src="docs/media/download.svg" width="420" alt="Download Kylmaro AI for Windows"></a></p>
+
 Climbed into the top 10 on Null's Royale and broke past the top 1,000 on Clash Royale, here is the full breakdown of how it works. The app by **Kylmaro** that plays Clash Royale battles in the MuMu emulator with six different AI models. Pick a model, press PLAY, and watch what it is thinking.
 
 > **Use it in Training Camp, friendly battles with people who agreed, or on a private server.** Bots break Clash Royale's terms of service, and using one can get an account banned. This is a research and hobby project, with no promise of results.
@@ -42,7 +44,7 @@ Three things **have to be** right, or the bot will not work: **Android 12**, a *
 Then open Kylmaro AI and press **Check setup**. It tells you if any of this is not right.
 
 ### The easy way
-1. Download **`KylmaroAI-Setup.exe`** from the Releases page and run it. Python, the AI libraries and all the models are inside.
+1. Download **[KylmaroAI-Setup.exe](https://github.com/kylmaroclash/kylmaro-ai/releases/latest/download/KylmaroAI-Setup.exe)** and run it. Python, the AI libraries and all the models are inside.
 2. [Set up MuMu Player](#set-up-mumu-player) and open the game in it. Then open Kylmaro AI and pick your game on the left.
 3. Press **Check setup**, next to PLAY. When nothing is red, go back to Play and press **PLAY**.
 
@@ -67,7 +69,7 @@ Still stuck? Press **Copy report** under the Check setup results and [open an is
 
 ### If you would rather not run an .exe
 1. Install [Python 3.12](https://www.python.org/downloads/) (tick "py launcher" if it asks). On this page click the green **Code** button > **Download ZIP**, and unzip it.
-2. On the Releases page open **Model files**, download the models you want (or all 7) and put them in the `models` folder. They are separate because they are too big for the ZIP.
+2. Open **[Model files](https://github.com/kylmaroclash/kylmaro-ai/releases/tag/models)**, download the models you want (or all 7) and put them in the `models` folder. They are separate because they are too big for the ZIP.
 3. Run `install.bat`, then `Start Kylmaro AI.bat`. Both are short text files you can read first.
 
 **NVIDIA card?** The installer runs the AI on the processor, which is fast enough. To use the card, take this second way and install [PyTorch with CUDA](https://pytorch.org/get-started/locally/) in `.venv`.
