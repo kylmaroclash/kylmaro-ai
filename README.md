@@ -83,7 +83,7 @@ Still stuck? Press **Copy report** under the Check setup results and [open an is
 
 ## Models
 
-| Model | Original creator | Best deck | How good (Kylmaro's opinion) |
+| Model | Original creator | Best deck | How good (My opinion, and based on how I tested) |
 |---|---|---|---|
 | **Kylmaro-PlanC-u280** | Superbaaaaber, trained further by Kylmaro | Evo Furnace / Hero E-Wiz | Best model can only run one deck. Way better than at the bridge spam deck it was trained on, defends better than v15. This was the model that got top 10 on Nulls Royale. |
 | **v15-general** | Jaasssoooonnnnn and FirstLight CR | Any deck, best with bridge spam | 2nd best/ Best generalist model (Best at most decks) |
