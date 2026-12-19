@@ -1,0 +1,34 @@
+name: Something is not working
+description: Get help with Kylmaro AI
+body:
+  - type: markdown
+    attributes:
+      value: Please look at **Common problems** in the README first. Never post passwords, account names or game IDs here.
+  - type: textarea
+    id: report
+    attributes:
+      label: Check setup report
+      description: In Kylmaro AI press "Check setup" (next to PLAY), then "Copy report", and paste it here. If the app does not open, write that instead.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How did you install it?
+      options:
+        - KylmaroAI-Setup.exe
+        - install.bat
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Session activity (optional)
+      description: On the Play page press "Copy" above Session activity. Check it for names before you paste it.

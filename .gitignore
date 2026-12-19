@@ -1,0 +1,19 @@
+.venv/
+/python/
+/build/
+/dist/
+__pycache__/
+*.pyc
+# model files are too big for git: they go on the Releases page (see models/README.md)
+models/*.pt
+models/*.onnx
+models/*.npz
+# your own data: never share these
+agent/runs/
+agent/launcher_prefs.json
+agent/local_account.json
+agent/overlay*.json
+agent/*.flag
+*.log
+training/runs*/
+training/exams*/
